@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./github_header.png" width="100%" alt="Software Developer Header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0C4A6E,100:38BDF8&height=170&section=header" width="100%" alt="Software Developer Header"/>
 
 <h1>Vijaya Satavahan Busi</h1>
 
@@ -12,37 +12,41 @@
 
 <p>Building scalable enterprise applications and reliable software solutions.</p>
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=40&lines=Full+Stack+Software+Developer;Building+Enterprise+Applications;Developing+Secure+REST+APIs;Writing+Clean%2C+Reliable+Code" alt="Developer Introduction"/></a>
+
+<br/>
+
 <a href="https://www.linkedin.com/in/satavahanit"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:busisatavahan290503@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://github.com/vijay29052003?tab=repositories"><img src="https://img.shields.io/badge/Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Software+Developer;Building+Enterprise+Applications;Developing+Secure+REST+APIs" alt="Developer Introduction"/>
-
 </div>
 
----
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:38BDF8&height=3" width="100%" alt=""/>
 
 <!-- ===================== ABOUT ME ===================== -->
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a **Full Stack Software Developer** focused on developing enterprise web applications using C#, .NET, Angular, and SQL databases.
+I'm a **Full Stack Software Developer** focused on developing enterprise web applications using **C#, .NET, Angular, and SQL databases**.
 
-- Backend development using C#, ASP.NET Core, and .NET Web API.
-- Frontend development using Angular, HTML, CSS, and JavaScript.
-- Database development and integration using SQL Server and MySQL.
-- REST API development, testing, and integration.
-- JWT authentication and authorization.
-- API testing and documentation using Postman and Swagger.
-- Writing clean, maintainable, and reliable application code.
+- 🔧 Backend development using C#, ASP.NET Core, and .NET Web API.
+- 🎨 Frontend development using Angular, HTML, CSS, and JavaScript.
+- 🗄️ Database development and integration using SQL Server and MySQL.
+- 🔌 REST API development, testing, and integration.
+- 🔐 JWT authentication and authorization.
+- 🧪 API testing and documentation using Postman and Swagger.
+- ✨ Writing clean, maintainable, and reliable application code.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:38BDF8&height=3" width="100%" alt=""/>
 
 <!-- ===================== TECHNICAL SKILLS ===================== -->
 
-## Technical Skills
+## 🛠️ Technical Skills
+
+<div align="center">
 
 ### Programming Languages
 
@@ -91,23 +95,30 @@ I'm a **Full Stack Software Developer** focused on developing enterprise web app
 <a href="https://visualstudio.microsoft.com/" title="Visual Studio"><img src="https://skillicons.dev/icons?i=visualstudio&theme=light" height="45" alt="Visual Studio"/></a>
 </p>
 
----
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:38BDF8&height=3" width="100%" alt=""/>
 
 <!-- ===================== CORE CONCEPTS ===================== -->
 
-## Core Concepts
+## 🧠 Core Concepts
+
+<div align="center">
 
 <p>
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview" title="Client-Server Architecture"><img src="https://img.shields.io/badge/Client--Server_Architecture-2563EB?style=for-the-badge" alt="Client-Server Architecture"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://learn.microsoft.com/en-us/aspnet/core/web-api/" title="REST API Design"><img src="https://img.shields.io/badge/REST_API_Design-0891B2?style=for-the-badge" alt="REST API Design"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://learn.microsoft.com/en-us/sql/relational-databases/" title="Database Design"><img src="https://img.shields.io/badge/Database_Design-059669?style=for-the-badge" alt="Database Design"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://jwt.io/introduction" title="JWT Authentication"><img src="https://img.shields.io/badge/JWT_Authentication-4338CA?style=for-the-badge" alt="JWT Authentication"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://learn.microsoft.com/en-us/aspnet/core/performance/caching/overview" title="Caching"><img src="https://img.shields.io/badge/Caching-0E7490?style=for-the-badge" alt="Caching"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://docs.aws.amazon.com/elasticloadbalancing/" title="Load Balancing"><img src="https://img.shields.io/badge/Load_Balancing-7C3AED?style=for-the-badge" alt="Load Balancing"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://microservices.io/" title="Microservices"><img src="https://img.shields.io/badge/Microservices-64748B?style=for-the-badge" alt="Microservices"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://aws.amazon.com/architecture/well-architected/" title="Scalability and Availability"><img src="https://img.shields.io/badge/Scalability_&_Availability-475569?style=for-the-badge" alt="Scalability and Availability"/></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview" title="Client-Server Architecture"><img src="https://img.shields.io/badge/Client--Server_Architecture-2563EB?style=for-the-badge" alt="Client-Server Architecture"/></a>&nbsp;
+<a href="https://learn.microsoft.com/en-us/aspnet/core/web-api/" title="REST API Design"><img src="https://img.shields.io/badge/REST_API_Design-0891B2?style=for-the-badge" alt="REST API Design"/></a>&nbsp;
+<a href="https://learn.microsoft.com/en-us/sql/relational-databases/" title="Database Design"><img src="https://img.shields.io/badge/Database_Design-059669?style=for-the-badge" alt="Database Design"/></a>&nbsp;
+<a href="https://jwt.io/introduction" title="JWT Authentication"><img src="https://img.shields.io/badge/JWT_Authentication-4338CA?style=for-the-badge" alt="JWT Authentication"/></a>
+<br/>
+<a href="https://learn.microsoft.com/en-us/aspnet/core/performance/caching/overview" title="Caching"><img src="https://img.shields.io/badge/Caching-0E7490?style=for-the-badge" alt="Caching"/></a>&nbsp;
+<a href="https://docs.aws.amazon.com/elasticloadbalancing/" title="Load Balancing"><img src="https://img.shields.io/badge/Load_Balancing-7C3AED?style=for-the-badge" alt="Load Balancing"/></a>&nbsp;
+<a href="https://microservices.io/" title="Microservices"><img src="https://img.shields.io/badge/Microservices-64748B?style=for-the-badge" alt="Microservices"/></a>&nbsp;
+<a href="https://aws.amazon.com/architecture/well-architected/" title="Scalability and Availability"><img src="https://img.shields.io/badge/Scalability_%26_Availability-475569?style=for-the-badge" alt="Scalability and Availability"/></a>&nbsp;
 <a href="https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/welcome.html" title="Message Queues"><img src="https://img.shields.io/badge/Message_Queues-92400E?style=for-the-badge" alt="Message Queues"/></a>
 </p>
+
+</div>
 
 - **Object-Oriented Programming:** Encapsulation, inheritance, abstraction, and polymorphism.
 - **API Development:** HTTP methods, status codes, validation, and CRUD operations.
@@ -115,11 +126,11 @@ I'm a **Full Stack Software Developer** focused on developing enterprise web app
 - **Database Management:** SQL queries, relational data, and database integration.
 - **Performance:** Efficient queries, API response-time improvements, and caching fundamentals.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:38BDF8&height=3" width="100%" alt=""/>
 
 <!-- ===================== PROFESSIONAL EXPERIENCE ===================== -->
 
-## Professional Experience
+## 💼 Professional Experience
 
 ### Software Engineer — Containe Technologies Limited
 
@@ -127,25 +138,25 @@ I'm a **Full Stack Software Developer** focused on developing enterprise web app
 
 **Technologies:** C# · .NET · Angular · SQL Server
 
-- Developed and maintained RESTful APIs for enterprise web applications.
-- Contributed to backend API performance improvements.
-- Developed frontend components for enterprise application modules.
-- Implemented CRUD operations and database integrations.
-- Tested and validated API endpoints using Postman and Swagger.
-- Worked across frontend, backend, and database layers.
-- Supported application maintenance, debugging, and code quality improvements.
+- ▸ Developed and maintained RESTful APIs for enterprise web applications.
+- ▸ Contributed to backend API performance improvements.
+- ▸ Developed frontend components for enterprise application modules.
+- ▸ Implemented CRUD operations and database integrations.
+- ▸ Tested and validated API endpoints using Postman and Swagger.
+- ▸ Worked across frontend, backend, and database layers.
+- ▸ Supported application maintenance, debugging, and code quality improvements.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:38BDF8&height=3" width="100%" alt=""/>
 
 <!-- ===================== FEATURED PROJECTS ===================== -->
 
-## Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### API Rate Limiter & ERP Applications
+### 🏢 API Rate Limiter & ERP Applications
 
 <a href="https://dotnet.microsoft.com/"><img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/></a>&nbsp;&nbsp;
 <a href="https://angular.dev/"><img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"/></a>&nbsp;&nbsp;
@@ -166,7 +177,7 @@ Enterprise application workflows and backend API functionality designed to suppo
 </td>
 <td width="50%" valign="top">
 
-### AI-Powered Real-Time Communication System
+### 🤟 AI-Powered Real-Time Communication System
 
 <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/></a>&nbsp;&nbsp;
 <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/></a>&nbsp;&nbsp;
@@ -194,33 +205,42 @@ An AI-powered communication system designed to interpret sign-language gestures 
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:38BDF8&height=3" width="100%" alt=""/>
 
-<!-- ===================== EDUCATION ===================== -->
+<!-- ===================== EDUCATION & CERTIFICATIONS ===================== -->
 
-## Education
+## 🎓 Education & Certifications
 
-### Bachelor of Technology — Computer Science and Engineering
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Sri Vasavi Institute of Engineering and Technology**
+### Education
 
-<img src="https://img.shields.io/badge/Graduation-2024-2563EB?style=for-the-badge" alt="Graduation 2024"/>&nbsp;&nbsp;&nbsp;
+**Bachelor of Technology — Computer Science and Engineering**
+
+Sri Vasavi Institute of Engineering and Technology
+
+<img src="https://img.shields.io/badge/Graduation-2024-2563EB?style=for-the-badge" alt="Graduation 2024"/>&nbsp;
 <img src="https://img.shields.io/badge/CGPA-7.82%2F10-059669?style=for-the-badge" alt="CGPA 7.82"/>
 
----
+</td>
+<td width="50%" valign="top">
 
-<!-- ===================== CERTIFICATIONS ===================== -->
+### Certifications & Professional Development
 
-## Certifications & Professional Development
+- 🏅 **AWS AI/ML Data Engineer Internship**
+- 🏅 **Postman API Fundamentals Student Expert — 2025**
 
-- **AWS AI/ML Data Engineer Internship**
-- **Postman API Fundamentals Student Expert — 2025**
+</td>
+</tr>
+</table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:38BDF8&height=3" width="100%" alt=""/>
 
 <!-- ===================== GITHUB STATISTICS ===================== -->
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
@@ -233,11 +253,11 @@ An AI-powered communication system designed to interpret sign-language gestures 
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:38BDF8&height=3" width="100%" alt=""/>
 
 <!-- ===================== CONTACT ===================== -->
 
-## Let's Connect
+## 🤝 Let's Connect
 
 <div align="center">
 
@@ -249,10 +269,8 @@ An AI-powered communication system designed to interpret sign-language gestures 
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:06B6D4&height=4&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0C4A6E,100:38BDF8&height=110&section=footer&reversal=true" width="100%" alt=""/>
 
-<br/>
-
-<sub>Thank you for visiting my profile.</sub>
+<sub>Thank you for visiting my profile ✦</sub>
 
 </div>
