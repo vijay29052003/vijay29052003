@@ -194,5 +194,5 @@ Sri Vasavi Institute of Engineering and Technology<br/>
 <a href="https://www.linkedin.com/in/satavahanit"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/vijay29052003"><img src="https://img.shields.io/badge/GitHub-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:7C3AED,100:FF6AC1&height=120&section=footer&reversal=true" width="100%" alt=""/>
-<sub>Thank you for visiting my profile ✦</sub>
+<sub>Thank you for visiting my profile</sub>
 </div>
