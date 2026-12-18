@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6AC1,50:7C3AED,100:06B6D4&height=230&section=header&text=Vijaya+Satavahan+Busi&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Full+Stack+Software+Developer&descSize=20&descAlignY=60&animation=twinkling" width="100%" alt="Vijaya Satavahan Busi - Full Stack Software Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6AC1,50:7C3AED,100:06B6D4&height=230&section=header&text=Vijaya+Satavahan+Busi&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Software+Developer&descSize=20&descAlignY=60&animation=twinkling" width="100%" alt="Vijaya Satavahan Busi - Full Stack Software Developer"/>
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=3000&pause=800&color=FF6AC1&center=true&vCenter=true&width=700&height=45&lines=Full+Stack+Software+Developer;Building+Scalable+Enterprise+Applications;Developing+Secure+REST+APIs;Writing+Clean%2C+Reliable+Code" alt="Typing animation of developer introduction"/></a>
 <div><b>C# · .NET · Angular · SQL Server · REST APIs</b></div>
 <div>Building scalable enterprise applications and reliable software solutions.</div>
