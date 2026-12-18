@@ -5,7 +5,7 @@
 <div><b>C# · .NET · Angular · SQL Server · REST APIs</b></div>
 <div>Building scalable enterprise applications and reliable software solutions.</div>
 <a href="https://www.linkedin.com/in/satavahanit"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:busisatavahan290503@gmail.com"><img src="https://img.shields.io/badge/Email-FF6AC1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:satavahanit@gmail.com"><img src="https://img.shields.io/badge/Email-FF6AC1?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/vijay29052003?tab=repositories"><img src="https://img.shields.io/badge/Projects-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/></a>
 </div>
 
